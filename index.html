@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For Dinithi 💖</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #ffd6e8, #ffeef6);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Poppins', sans-serif;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .card {
+      background: white;
+      padding: 30px 20px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+      max-width: 360px;
+      width: 90%;
+    }
+
+    h1 {
+      color: #ff4d88;
+      font-size: 26px;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: #555;
+      font-size: 16px;
+      margin-bottom: 20px;
+    }
+
+    .song {
+      font-size: 13px;
+      color: #888;
+      margin-bottom: 15px;
+    }
+
+    .buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      position: relative;
+    }
+
+    button {
+      padding: 14px;
+      font-size: 16px;
+      border-radius: 30px;
+      border: none;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    #yes {
+      background: #ff4d88;
+      color: white;
+    }
+
+    #louder {
+      background: #ff85b3;
+      color: white;
+    }
+
+    #no {
+      background: #eee;
+      color: #555;
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    button:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Background Music -->
+  <audio autoplay loop>
+    <source src="neth-manema.mp3" type="audio/mpeg">
+  </audio>
+
+  <div class="card">
+    <h1>Hey Dinithi 💕</h1>
+    <p>
+      I made this little website just for you…  
+      Every time I think of you, my heart smiles 🥰
+    </p>
+
+    <div class="song">🎶 Neth Manema – Dilu Beats</div>
+
+    <h1>Will you be mine? 💖</h1>
+
+    <div class="buttons">
+      <button id="yes" onclick="yesClicked()">YES 💖</button>
+      <button id="louder" onclick="yesClicked()">YES BUT LOUDER 😄</button>
+      <button id="no">No 🙃</button>
+    </div>
+  </div>
+
+  <script>
+    const noBtn = document.getElementById("no");
+
+    noBtn.addEventListener("mouseover", () => {
+      const x = Math.random() * 250 - 125;
+      const y = Math.random() * 250 - 125;
+      noBtn.style.transform = `translate(${x}px, ${y}px)`;
+    });
+
+    function yesClicked() {
+      document.body.innerHTML = `
+        <div style="
+          height:100vh;
+          display:flex;
+          justify-content:center;
+          align-items:center;
+          flex-direction:column;
+          background: linear-gradient(135deg, #ffd6e8, #ffeef6);
+          font-family: Poppins, sans-serif;
+          text-align:center;
+        ">
+          <h1 style="color:#ff4d88;">Dinithi 💕🥹</h1>
+          <p style="font-size:18px;">
+            You just made me the happiest person alive 💖  
+            I promise to make you smile every day 🌸
+          </p>
+        </div>
+      `;
+    }
+  </script>
+
+</body>
+</html>proposal/
+ ├── index.html
+ └── neth-manema.mp3
